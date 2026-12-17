@@ -11,9 +11,13 @@ For my full list of publications, please see my [**Google Scholar page**](https:
 
 #### **2026**
 
+41\. Thompson, E.R., Forsyth, D.M., Driscoll, D.A., Venn, S.E., **Geary, W.L.**, Emerson, L.D. and Ritchie, E.G. (2026), Impacts of invasive ungulates on ecosystems: a global systematic review and meta-analysis. *Biological Reviews*.
+
+40\. Lloyd, N., Morgan, J.W., **Geary, W.L.** and Price, J.N., 2026. 'An abrupt increase in fire frequency in high mountain peatlands of southern Australia.' *Journal of Pyrogeography*
+
 39\. Marshall, E., McColl-Gausden, S., Bentley, P., **Geary, W.L.**, Kultaev, D., Ababei, D., Collins, L., Bennett, L. & Penman, T. 2026. 'Implications of changing fire risk for conservation management.' *Ecological Applications* 
 
-38\. Nimmo, D.G., **Geary, W.**, Moore, H.A., Wooster, E.I., Jolly, C.J., Linley, G.D., McAuley, C., Nichols, H., Simpson, A., Sonter, L.J., Westaway, D., Tayer, T.C, Wilson, B.C. and Cowan, M.A. 2026. The Underestimated Global Impact of Mining on Threatened Species. *Cell Sustainability*
+38\. Nimmo, D.G., **Geary, W.**, Moore, H.A., Wooster, E.I., Jolly, C.J., Linley, G.D., McAuley, C., Nichols, H., Simpson, A., Sonter, L.J., Westaway, D., Tayer, T.C, Wilson, B.C. and Cowan, M.A. 2026. 'The Underestimated Global Impact of Mining on Threatened Species.' *Cell Sustainability*
 
 37\. **Geary, W.L.**, Tulloch, A.I.T, Doherty, T.S., Nimmo, D.G., Ritchie, E.G., Hanson, J.O., Maxwell, M.A. & Wayne, A.F. 2026. 'Optimising fire and predator management for conservation.' *Journal of Applied Ecology*
 

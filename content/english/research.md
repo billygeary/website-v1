@@ -5,7 +5,7 @@ description: Projects page
 title: Projects
 ---
 
-My research quantifies, explains and predicts how cumulative pressures drive biodiversity loss, and develops the tools to manage them. I work on pressures ranging from fire and predation to land use change and business activity, using ecological modelling to turn that understanding into evidence for conservation managers, businesses and regulators.
+My research quantifies, explains and predicts how cumulative pressures drive biodiversity loss, and develops the tools to manage them. I work on pressures ranging from fire and predation to land use change and business activity, using ecological modelling to turn that understanding into evidence for conservation managers, businesses and regulators. I am especially interested in understanding the cumulative effects of multiple pressures on biodiversity and using quantitative approaches to disentangle their impacts and inform policy and management.
 
 1.  Understanding compounding threats and disturbances
 
@@ -17,9 +17,9 @@ Key papers:
 -   Geary et al. (2023). Identifying historical and future global change drivers that place species recovery at risk. *Global Change Biology*
 -   Geary et al. (2019). Threat Webs: re-framing the co-occurrence and interactions of threats to biodiversity. *Journal of Applied Ecology*
 
-2\. Quantifying the impacts of business activity on biodiversity
+2\. Quantifying the impacts of economic and business activity on biodiversity
 
-Economic activity is one of the largest drivers of pressure on biodiversity, and it is a pressure that can be measured, attributed and changed. We use species distribution models to estimate the scale, location and intensity of business impacts on nature, informing nature-related disclosure, business practice and investment decisions.
+Economic activity is one of the largest drivers of pressure on biodiversity, and it is a pressure that can be measured, attributed and changed. We use species distribution models to estimate the scale, location and intensity of economic and private sector impacts on nature, informing nature-related disclosure, business practice and investment decisions.
 
 Key papers:
 
