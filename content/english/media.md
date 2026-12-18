@@ -5,8 +5,6 @@ description: Media page
 title: Media
 ---
 
-I have appeared on national TV (e.g. ABC News Breakfast), radio (e.g. ABC Radio) and online media (e.g. The Guardian, The Conversation) to discuss my research.
-
 #### **Recorded Talks**
 
 See below for some recorded presentations of my research.
@@ -17,8 +15,6 @@ See below for some recorded presentations of my research.
           style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
           allowfullscreen></iframe>
 </div>
-
-[![ARI Research Seminar](https://img.youtube.com/vi/ZqL1UBnHogY/0.jpg)](https://www.youtube.com/watch?v=VLjEQn3O6ns&t=16s)
 
 #### **The Conversation**
 
